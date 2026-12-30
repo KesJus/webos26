@@ -37,8 +37,27 @@ cp ~/Desktop/webos-app/ipk-control/appinfo.json .
 cp ~/Desktop/webos-app/ipk-data/index.html .
 cp ~/Desktop/webos-app/ipk-data/icon.png .
 # webos2026-ipk-Filmai
+ ares-setup-device    -- pasirenkam modify (device ir IP)               
+name            deviceinfo                   connection  profile  passphrase
+--------------  ---------------------------  ----------  -------  ----------
+LGTV (default)  prisoner@192.168.0.230:9922  ssh         tv       DB987C    
+LG              prisoner@192.168.0.230:9922  ssh         tv       DB987C    --nebereikalingas
+emulator        developer@127.0.0.1:6622     ssh         tv                 
+
+** You can modify the device info in the above list, or add new device.
+? Select modify
+? Select a device LGTV
+? Enter Device IP address: 192.168.0.100
+? Enter Device Port: 9922
+? Enter ssh user: prisoner
+? Enter description: Filmai
+? Save ? Yes
+name            deviceinfo                   connection  profile  passphrase
+--------------  ---------------------------  ----------  -------  ----------
+LGTV (default)  prisoner@192.168.0.100:9922  ssh         tv       DB987C    
+
+( galima pakeisti json į v1.1.1)
 sukuria ipk, instaliuoja televizoriuje ir paleidžia
-galima pakeisti json į v1.1.1
 
 ares-package .
 ares-install --device LGTV ./lt.film.webapp_1.1.1_all.ipk
