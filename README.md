@@ -37,4 +37,9 @@ cp ~/Desktop/webos-app/ipk-control/appinfo.json .
 cp ~/Desktop/webos-app/ipk-data/index.html .
 cp ~/Desktop/webos-app/ipk-data/icon.png .
 # webos2026-ipk-Filmai
-# webos2026-ipk-Filmai
+sukuria ipk, instaliuoja televizoriuje ir paleidžia
+galima pakeisti json į v1.1.1
+
+ares-package .
+ares-install --device LGTV ./lt.film.webapp_1.1.1_all.ipk
+ares-launch --device LGTV lt.film.webapp
